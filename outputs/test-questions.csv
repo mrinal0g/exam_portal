@@ -1,0 +1,4 @@
+question,option_a,option_b,option_c,option_d,option_e,option_f,correct_options,allow_multiple,points
+"What is 2 + 2?",4,3,5,6,,,A,false,1
+"Which are web technologies?",HTML,CSS,JavaScript,Photoshop,,,"A, B, C",true,2
+"Which HTTP method is commonly used to retrieve a resource?",GET,POST,PUT,DELETE,,,A,false,1
